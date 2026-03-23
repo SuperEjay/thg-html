@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&display=swap"
+            rel="stylesheet"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="style.css" />
+        <title>Meal Package Details</title>
+    </head>
+
+    <body class="bg-gray-50 text-gray-900">
+        <div class="bg-[#fd562e] px-4 py-2">
+            <p class="mx-auto max-w-7xl text-center text-xs font-medium text-white sm:text-sm">
+                Free shipping on orders over $100.
+            </p>
+        </div>
+
+        <header class="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur-md supports-backdrop-filter:bg-white/80">
+            <nav class="mx-auto max-w-7xl px-4" aria-label="Main">
+                <div class="relative flex h-16 items-center justify-between md:h-18">
+                    <div class="hidden items-center gap-4 lg:flex">
+                        <a href="#" class="text-[13px] font-medium text-gray-700 transition-colors hover:text-[#fd562e] hover:underline">
+                            Meal Packages
+                        </a>
+                        <a href="#" class="text-[13px] font-medium text-gray-700 transition-colors hover:text-[#fd562e] hover:underline">
+                            Menu of the Week
+                        </a>
+                        <a href="#" class="text-[13px] font-medium text-gray-700 transition-colors hover:text-[#fd562e] hover:underline">
+                            Customized Meal Plan
+                        </a>
+                    </div>
+
+                    <button
+                        id="mobile-menu-toggle"
+                        type="button"
+                        class="inline-flex items-center justify-center rounded-lg border border-gray-300 p-2 text-gray-700 lg:hidden"
+                        aria-label="Open menu"
+                        aria-expanded="false"
+                        aria-controls="mobile-nav"
+                    >
+                        <span id="mobile-menu-icon-open-wrap">
+                            <i data-lucide="menu" class="h-5 w-5"></i>
+                        </span>
+                        <span id="mobile-menu-icon-close-wrap" class="hidden">
+                            <i data-lucide="x" class="h-5 w-5"></i>
+                        </span>
+                    </button>
+
+                    <div class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+                        <img src="/assets/images/thg-logo.png" class="h-auto max-h-12 w-auto object-contain md:max-h-16" alt="TheHeartyGrubPH" />
+                    </div>
+
+                    <div class="flex items-center gap-4 sm:gap-6">
+                        <button type="button" aria-label="Profile" class="text-gray-700 hover:text-[#fd562e]">
+                            <i data-lucide="user"></i>
+                        </button>
+                        <button type="button" aria-label="Cart" class="text-gray-700 hover:text-[#fd562e]">
+                            <i data-lucide="shopping-bag"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="mobile-nav" class="hidden border-t border-gray-200 py-3 lg:hidden">
+                    <div class="flex flex-col gap-3">
+                        <a href="#" class="rounded-lg px-2 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#fd562e]">
+                            Meal Packages
+                        </a>
+                        <a href="#" class="rounded-lg px-2 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#fd562e]">
+                            Menu of the Week
+                        </a>
+                        <a href="#" class="rounded-lg px-2 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#fd562e]">
+                            Customized Meal Plan
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="mx-auto grid w-full max-w-7xl gap-8 px-4 py-8 md:grid-cols-2">
+            <section class="rounded-2xl bg-white p-4 shadow-lg">
+                <img src="/assets/images/meal-bg.jpg" alt="Chicken Teriyaki Bowl" class="h-72 w-full rounded-xl object-cover" />
+            </section>
+
+            <section class="rounded-2xl bg-white p-6 shadow-lg">
+                <p class="text-xs font-semibold uppercase tracking-[0.15em] text-[#fd562e]">Meal Package Details</p>
+                <h1 class="mt-2 text-3xl font-extrabold text-gray-900">Chicken Teriyaki Bowl</h1>
+                <p class="mt-4 text-sm leading-relaxed text-gray-600">
+                    A balanced meal with grilled chicken, steamed rice, and seasonal vegetables in house-made teriyaki sauce. Great for lunch or
+                    dinner and prepared fresh daily.
+                </p>
+
+                <div class="mt-6">
+                    <h2 class="text-sm font-bold uppercase tracking-wide text-gray-800">Allergies</h2>
+                    <ul class="mt-2 space-y-2 text-sm text-gray-600">
+                        <li>Contains: Soy</li>
+                        <li>May contain traces of: Sesame</li>
+                        <li>Prepared in a kitchen that handles nuts and dairy.</li>
+                    </ul>
+                </div>
+
+                <div class="mt-6">
+                    <label for="restriction" class="text-sm font-bold uppercase tracking-wide text-gray-800">Restriction Selection</label>
+                    <select
+                        id="restriction"
+                        name="restriction"
+                        class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 outline-none transition focus:border-[#fd562e]"
+                    >
+                        <option value="none">No Restriction</option>
+                        <option value="less-sodium">Less Sodium</option>
+                        <option value="no-added-sugar">No Added Sugar</option>
+                        <option value="no-onion-garlic">No Onion / No Garlic</option>
+                        <option value="high-protein">High Protein</option>
+                    </select>
+                </div>
+
+                <div class="mt-6 flex items-end gap-4">
+                    <div>
+                        <label for="qty" class="text-sm font-bold uppercase tracking-wide text-gray-800">Qty</label>
+                        <input
+                            id="qty"
+                            name="qty"
+                            type="number"
+                            min="1"
+                            value="1"
+                            class="mt-2 w-24 rounded-lg border border-gray-300 px-3 py-2 text-sm text-gray-700 outline-none transition focus:border-[#fd562e]"
+                        />
+                    </div>
+                    <p class="text-3xl font-extrabold text-gray-900">$12.99</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="mt-6 w-full rounded-lg bg-[#fd562e] px-4 py-3 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-[#e44e29]"
+                >
+                    Add to Cart
+                </button>
+            </section>
+        </main>
+
+        <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+        <script>
+            lucide.createIcons();
+
+            (function () {
+                const toggle = document.getElementById("mobile-menu-toggle");
+                const panel = document.getElementById("mobile-nav");
+                const iconOpenWrap = document.getElementById("mobile-menu-icon-open-wrap");
+                const iconCloseWrap = document.getElementById("mobile-menu-icon-close-wrap");
+
+                if (!toggle || !panel) return;
+
+                function setOpen(open) {
+                    panel.classList.toggle("hidden", !open);
+                    toggle.setAttribute("aria-expanded", String(open));
+                    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+                    if (iconOpenWrap && iconCloseWrap) {
+                        iconOpenWrap.classList.toggle("hidden", open);
+                        iconCloseWrap.classList.toggle("hidden", !open);
+                    }
+                }
+
+                toggle.addEventListener("click", function () {
+                    const willOpen = panel.classList.contains("hidden");
+                    setOpen(willOpen);
+                });
+
+                setOpen(false);
+            })();
+        </script>
+    </body>
+</html>
